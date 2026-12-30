@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/pef",
+    "crates/ppc-runtime",
+    "crates/ppc-lifter",
+    "crates/ppc-jit",
+    "crates/carbon-shim",
+    "crates/spt-runner",
+    "crates/spt-app",
+]
+exclude = [
+    "generated/spt-recomp",
+]
+
+[workspace.package]
+edition = "2024"
+license = "GPL-3.0-or-later"
+version = "0.1.0"
+
+[profile.dev.package."*"]
+debug = 0
+
+[profile.release]
+opt-level = 2
+lto = false

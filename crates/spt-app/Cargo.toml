@@ -1,0 +1,77 @@
+[package]
+name = "spt-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "spongebob-typing"
+path = "src/main.rs"
+
+[dependencies]
+pef = { path = "../pef" }
+ppc-runtime = { path = "../ppc-runtime" }
+ppc-jit = { path = "../ppc-jit" }
+carbon-shim = { path = "../carbon-shim" }
+winit = "0.30"
+softbuffer = "0.4"
+cpal = "0.15"
+raw-window-handle = "0.6"
+objc2 = "0.5"
+objc2-foundation = { version = "0.2", features = [
+    "NSString",
+    "NSGeometry",
+    "NSAutoreleasePool",
+    "NSObject",
+    "NSURL",
+    "NSArray",
+    "NSDate",
+    "NSRunLoop",
+] }
+objc2-app-kit = { version = "0.2", features = [
+    "NSApplication",
+    "NSAlert",
+    "NSButton",
+    "NSColor",
+    "NSEvent",
+    "NSFont",
+    "NSMenu",
+    "NSMenuItem",
+    "NSOpenPanel",
+    "NSPanel",
+    "NSProgressIndicator",
+    "NSSavePanel",
+    "NSTextField",
+    "NSWindow",
+    "NSWorkspace",
+    "NSView",
+    "NSResponder",
+    "NSCell",
+    "NSControl",
+    "NSGraphics",
+    "NSImage",
+    "NSImageRep",
+    "NSBitmapImageRep",
+    "NSImageView",
+    "NSImageCell",
+    "NSPrintInfo",
+    "NSPrintOperation",
+    "NSPrintPanel",
+    "objc2-quartz-core",
+] }
+objc2-quartz-core = { version = "0.2", features = ["CALayer", "CAMetalLayer", "objc2-metal"] }
+objc2-metal = { version = "0.2", features = [
+    "MTLDevice",
+    "MTLResource",
+    "MTLCommandQueue",
+    "MTLCommandBuffer",
+    "MTLCommandEncoder",
+    "MTLRenderCommandEncoder",
+    "MTLRenderPass",
+    "MTLRenderPipeline",
+    "MTLLibrary",
+    "MTLTexture",
+    "MTLPixelFormat",
+    "MTLDrawable",
+    "MTLTypes",
+] }

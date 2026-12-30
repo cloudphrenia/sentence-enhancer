@@ -1,0 +1,21 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+
+# Vintage game disc contents & disk images (copyrighted assets + macOS resource forks)
+SpongeBob Typing/
+*.iso
+*.dmg
+*.img
+*.toast
+*.cdr
+
+# Generated lifted crates / dumps (regenerated from SPT by ppc-lifter)
+/generated/
+/.spt-userdata/
+/dist/
+/vendor/
+
+# Python venv & macOS metadata
+.venv/
+.DS_Store

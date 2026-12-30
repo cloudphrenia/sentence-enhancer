@@ -1,0 +1,11 @@
+[package]
+name = "pef"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "pef-inspect"
+path = "src/bin/pef_inspect.rs"
+
+[dependencies]

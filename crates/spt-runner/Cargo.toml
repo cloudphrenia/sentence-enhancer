@@ -1,0 +1,11 @@
+[package]
+name = "spt-runner"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pef = { path = "../pef" }
+ppc-runtime = { path = "../ppc-runtime" }
+ppc-jit = { path = "../ppc-jit" }
+carbon-shim = { path = "../carbon-shim" }
